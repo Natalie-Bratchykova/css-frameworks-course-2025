@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap</title>
+    <!-- Підключення стилів через cdn -->
+    <!-- <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    /> -->
+
+    <link
+      rel="stylesheet"
+      href="../node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+
+    <link rel="stylesheet" href="../styles/build/main.css" />
+    <link rel="stylesheet" href="../styles/build/pages/bootstrap.css" />
+  </head>
+  <body>
+    <header
+      class="container d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom"
+    >
+      <a
+        href="../index.html"
+        class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-decoration-none"
+      >
+        <span class="fs-4">Фреймворки</span>
+      </a>
+      <ul class="nav nav-pills">
+        <li class="nav-item">
+          <a
+            href="https://getbootstrap.com/docs/5.3/getting-started/introduction/"
+            target="_blank"
+            class="nav-link active"
+            >Документація</a
+          >
+        </li>
+        <li class="nav-item">
+          <a href="./tailwind.html" class="nav-link">Tailwind</a>
+        </li>
+        <li class="nav-item">
+          <a href="./materialize.html" class="nav-link">Materialize</a>
+        </li>
+      </ul>
+    </header>
+    <main>
+      <section class="section container">
+        <h2 class="section__title">Bootstrap</h2>
+        <div class="section__content">
+          <p class="section__text">
+            <mark>Bootstrap</mark> це один із найперших фреймворків для стилів,
+            які повністю змінили сприйняття та підхід до розробки як сайтів
+            (пришвидшили та дещо шаблонізували сайти), так і до самих
+            фреймворків, розпочавши таким чином еру компонентних фреймворків.
+          </p>
+          <p class="section__text">
+            <mark>Компонентні фреймворки</mark> - фреймворки, які заточенні та
+            створення та надання стилів для конкретних компонентів(хедеру,
+            картки, форми, поля вводу, кнопки, слайдеру, галереї, панелі
+            навігації, випадаючого списку, тощо). Це зручно тим, що тепер не
+            потрібно з 0 продумувати структуру та класи для створення елементу,
+            досить скористатись готовим рішенням та за необхідності
+            достилізувати.
+          </p>
+          <p class="section__text">
+            Проте, сам по собі Bootstrap не можна назвати повноцінно тільки
+            компонентним фреймворком, так як він також в собі включає елементи
+            утилітарних фреймворків.
+          </p>
+          <p class="section__text">
+            <mark> Утилітарні фреймворки</mark> - фреймворки, які заточені на
+            надання стилів для якоїсь певної властивості. Наприклад, нам тепер
+            не потрібно самотстійно прописувати для елементів певні властивості
+            в самому css файлі, досить додати необхідний класс (наприклад d-flex
+            для того, щоб задати display:flex).
+          </p>
+          <p class="section__text">
+            Далі поговоримо про способи підключення, їх переваги та недоліки,
+            можливості кастомізації та роботи із документацією.
+          </p>
+        </div>
+      </section>
+      <section class="section container">
+        <h2 class="section__title">Підключення через cdn</h2>
+        <div class="section__content">
+          <p class="section__text">
+            Тут буде повністю повторено все те, що написано в документації.
+          </p>
+          <p class="section__text">
+            Для того, щоб підключити наш фреймворк, використовуючи технологію
+            cdn, нам потрібно зробити наступні кроки:
+          </p>
+          <ol class="section__ordered-list">
+            <li class="section__item">
+              <p class="item__text">
+                Додати всередині тегу &lt;head&gt; наступну лінку, як показано
+                нижче
+              </p>
+              <pre><code class="language-html">&lt;head&gt;
+    ...
+    &lt;link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"&gt;
+    ...
+&lt;/head&gt;</code></pre>
+            </li>
+            <li class="section__item">
+              <p class="item__text">
+                Додати перед закриваючим тегом &lt;body&gt; як показано нижче
+              </p>
+              <pre><code class="language-html">
+    &lt;script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"&gt;&lt;/script&gt;
+    ...
+&lt;/body&gt;</code></pre>
+            </li>
+          </ol>
+          <p class="section__text">На цьому підключення завершено✅</p>
+          <p class="section__text">
+            Тепер ми можемо переходити в розділ
+            <mark>Examples</mark>документації та брати приклади, додавати до
+            своїх сторінок та переконуватись, що все підключено та працює.
+          </p>
+        </div>
+      </section>
+      <section class="section container">
+        <h2 class="section__title">Переваги та недоліки такого підходу</h2>
+        <div class="section__content">
+          <p class="section__text"><mark>Перевагами є</mark>:</p>
+          <ul class="section__list problem-list">
+            <li class="section__item">Простіше реалізувати.</li>
+            <li class="section__item">
+              Відсутня потреба в додатковому доналаштуванні.
+            </li>
+            <li class="section__item">
+              Нам не потрібно скачувати собі купу файлів (структура фреймворку
+              показана на
+              <a
+                target="_blank"
+                href="https://getbootstrap.com/docs/5.3/getting-started/contents/"
+                class="section__link"
+                >сторінці</a
+              >). Нам достатньо просто додати пару посилань і ми можемо вже
+              використовувати фреймворк.
+            </li>
+          </ul>
+
+          <p class="section__text"><mark>Недоліками</mark> такого підходу є</p>
+          <ul class="section__list issue-list">
+            <li class="section__item">
+              Не можливо перевизначити стилі без стоврення власного файлу та
+              переписування в ньому. Для цього варто слідкувати за тим, що
+              підключення стилів фреймворку має бути
+              <mark>обов'язкого</mark> перед нашими власними;
+            </li>
+            <li class="section__item">
+              За відсутності підключення до інтернету стилі не будуть доступні
+              (при роботі локально)
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section container">
+        <h2 class="section__title">Установка та підключення</h2>
+        <div class="section__content">
+          <p class="section__text">
+            Аналогічно до попередньої секції ми будемо виконувати всі кроки,
+            описані в документації
+          </p>
+
+          <ol class="section__ordered-list">
+            <li class="section__item">
+              <p class="item__text">
+                В терміналі пишемо наступну команду (копіюмо її з документації)
+              </p>
+              <pre><code class="language-powershell">npm i bootstrap@5.3.8</code></pre>
+              <p class="item__text">
+                Тут ми вказуємо npm - пакетний менеджер, i - встановити
+                (скорочено від install), далі назву пакету та необхідну нам
+                версію
+              </p>
+            </li>
+            <li class="section__item">
+              <p class="section__text">
+                Далі нам потрібно, аналогічно до попереднього підходу,
+                підключити стилі та скрипти до сторінки. Воно все лежить в папці
+                <i>node_modules/bootstrap</i>
+              </p>
+              <p class="section__text">
+                Для підключення стилів робимо наступне
+              </p>
+              <pre><code class="language-html">&lt;head&gt;
+    ...
+    &lt;link rel="stylesheet"href="../node_modules/bootstrap/dist/css/bootstrap.min.css"&gt;
+    ...
+&lt;/head&gt;</code></pre>
+              <p class="section__text">Для підключення скриптів</p>
+              <pre><code class="language-html">&lt;script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js" &gt;&lt;/script&gt;
+    ...
+&lt;/body&gt;</code></pre>
+            </li>
+          </ol>
+
+          <p class="section__text">
+            При більш уважному ознайомлені зі структурою файлів можна побачити
+            наступну ситуацію: у нас є 2 файли <i>bootstrap.min.js</i> та
+            <i>bootstrap.bundle.min.js</i>
+          </p>
+          <p class="section__text">
+            <i><mark>bootstrap.min.js</mark></i> відповідає за базові функції
+            (різні анімації) не включаючи сторонні сервіси(для більш гарних
+            анімацій для взаємодії з елементами)
+          </p>
+          <p class="section__text">
+            <i><mark>bootstrap.bundle.min.js</mark></i> в свою чергу включає цю
+            інтеграцію
+          </p>
+          <p class="section__text">
+            Різниця між ними буквально в кільки кілобайт і порада з документації
+            полягає в тому, що якщо нам важливо максимально мінімізувати розмір
+            файлів і ми знаємо, що не будемо використовувти сторонні сервіси
+            (наприклад, ми знаємо, що не потребуємо стилів для підказок), то ми
+            використовуємо не bundle версію.
+          </p>
+        </div>
+      </section>
+      <section class="section container">
+        <h2 class="section__title">Основні переваги даного методу</h2>
+        <ul class="section__list problem-list">
+          <li class="section__item">
+            Доступ до файлів незалежно від доступу до мережі.
+          </li>
+          <li class="section__item">
+            Можливість перевизначати наявні стилі:
+
+            <p class="section__text"></p>
+            <pre><code class="language-css">// Необхідно згідно документації
+@import "../../../node_modules/bootstrap/scss/functions";
+// тут можемо перевизначити змінні для фону та кольору тексту сторінки
+$body-bg: #1c1f2f;
+$body-color: #d1caf2;
+// Необхідно згідно документації
+@import "../../../node_modules/bootstrap/scss/variables";
+@import "../../../node_modules/bootstrap/scss/variables-dark";
+@import "../../../node_modules/bootstrap/scss/maps";
+@import "../../../node_modules/bootstrap/scss/mixins";
+@import "../../../node_modules/bootstrap/scss/root";
+</code></pre>
+            <p class="section__text">
+              В результаті маємо стилі які зараз присутні на сторінці
+            </p>
+          </li>
+        </ul>
+      </section>
+      <section class="section container">
+        <h2 class="section__title"><mark>Домашнє завдання</mark></h2>
+        <div class="section__content">
+          <ol class="section__ordered-list">
+            <li class="section__item item">
+              Ознайомитись із матеріалами по bootstrap.
+            </li>
+
+            <li class="section__item item">
+              Ознайомитись із прикладами компонентів та сторінок за
+              <a
+                target="_blank"
+                href="https://getbootstrap.com/docs/5.3/examples/"
+                class="section__link"
+                >посиланням</a
+              >.
+            </li>
+            <li class="section__item item">
+              Використовуючи
+              <strong>
+                <a
+                  class="section__link"
+                  href="https://www.w3schools.com/bootstrap/tryit.asp?filename=trybs_temp_store&stacked=h"
+                  target="_blank"
+                  >аналог</a
+                >
+              </strong>
+              зробити схожий за структурою сайт, використовуючи метод
+              підключення через cdn.
+            </li>
+            <li class="section__item item">
+              Результат опублікувати на github pages.
+            </li>
+            <li class="section__item item">
+              Використовуючи наступний
+              <strong>
+                <a
+                  class="section__link"
+                  href="https://getbootstrap.com/docs/5.3/examples/blog/"
+                  target="_blank"
+                  >приклад</a
+                ></strong
+              >
+              створити сайт, встановивши при цьому фреймворк. Змініть колір
+              тексту та кнопок, використовуючи при цьому перевизначення стилів
+              для змінних.
+            </li>
+            <li class="section__item item">
+              Результати опублікувати в github pages
+            </li>
+            <li class="section__item item">
+              Лінки на сторінки + код прислати на перевірку.
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+     <div class="footer-content container">
+         <p class="footer__text">
+        Стилізовано із використанням bootstrap
+      </p>
+      <p class="footer__text">
+          Для фрагментів коду було використано інструмен
+          <a class="footer__link" href="https://prismjs.com/" target="_blank"
+            >Prism</a
+          >
+          та підключено через cdn
+          <p class="footer__text">Матеріал було підготовано в рамках курсу</p>
+        </p>
+     </div>
+    </footer>
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Підключення скриптів через cdn -->
+    <!-- <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script> -->
+  </body>
+</html>

@@ -1,0 +1,33 @@
+.footer {
+  @include theme-gradient();
+}
+.footer__content {
+  color: $text-base-color;
+}
+.footer__text {
+  margin: 0;
+}
+
+.footer__link {
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  font-style: italic;
+
+  &:after {
+    position: absolute;
+    display: block;
+    width: 100%;
+    content: "";
+    height: 1px;
+    background: $text-base-color;
+    opacity: 0;
+    top: 100%;
+    left: 0;
+  }
+
+  &:hover:after {
+    opacity: 1;
+    transition: opacity 0.2s ease-in;
+  }
+}

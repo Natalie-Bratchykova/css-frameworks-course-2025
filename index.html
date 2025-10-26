@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Фреймворки</title>
+    <link rel="stylesheet" href="./styles/build/main.css" />
+    <link rel="stylesheet" href="./styles/build/pages/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navigation content__wrapper">
+        <div class="navigation__logo">
+          <a class="link" href="./index.html">Фреймворки</a>
+        </div>
+        <ul class="navigation__links">
+          <li class="navigation__link">
+            <a class="link" href="./pages/bootstrap.html">Bootstrap</a>
+          </li>
+          <li class="navigation__link">
+            <a class="link" href="./pages/tailwind.html">Tailwind</a>
+          </li>
+          <li class="navigation__link">
+            <a class="link" href="./pages/materialize.html">Materialize</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="page-content">
+      <section class="framework-hero-section section content__wrapper">
+        <h1 class="section__title">Що таке <mark>фреймворк</mark>?</h1>
+        <div class="section__content">
+          <p class="section__text">
+            Фреймворки - набір готових рішень, які були вироблені та зібрані
+            командами розробників, що пройшли довгий та тернистий шлях, наловили
+            купу багів і не готові проходити цей шлях знову.
+          </p>
+          <p class="section__text">
+            Більш научно і по розумному можна почитати за посиланням тут(або
+            навіть переглянути відео нижче) про те, що ж таке фрейморк, ми на
+            цьому загострюватись не будемо, так як сьогодні нам цікаво дослідити
+            що таке фреймворки для сss.
+          </p>
+        </div>
+      </section>
+      <section class="section content__wrapper">
+        <h2 class="section__title">
+          Для чого потрібен та які потреби закривають?
+        </h2>
+        <div class="section__content">
+          <p class="section__text">
+            Тут все просто.
+            <mark>Воно потрібно для того, щоб не було складно)))</mark>
+          </p>
+          <p class="section__text">
+            Трішки контексту: в епоху браузерних війн (коли вони воювали за
+            користувачів), різні браузери додавали якомога більше фічей для
+            того, щоб покращувати взаємодію користувачів. Якісь фічі були
+            доступні для одного браузера та геть не доступні для інших, що
+            робило його унікальним для користувачів (та робило роботу фронт енд
+            розробників просто пекельною, бо треба пам'ятати всі нюанси)).
+          </p>
+          <p class="section__text">
+            І, хоча зараз вже такого прям і немає, все ж деякі моменти для
+            роботи зі стилями залишились в різних браузерах дещо спеціфичними.
+            Для прикладу, візьмемо стилізацію скрол бару (повзунок з боку
+            сторінки). Так стилі вишлядатимуть для Chrome та йому подібних
+            браузерів (Safari, Edge):
+          </p>
+          <pre><code class="language-css">
+::-webkit-scrollbar {
+  width: 12px;                 
+  height: 12px;                 
+}
+
+::-webkit-scrollbar-track {
+  background: #f0f0f0;          
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d32f2f;   
+  border-radius: 6px;
+  border: 2px solid #f0f0f0;   
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #b71c1c;   
+}
+
+</code></pre>
+          <p class="section__text">Для всіх, у кого спільний рушій с Mozila:</p>
+          <pre><code class="language-css">
+*{
+  scrollbar-width: thin;            
+  scrollbar-color: #d32f2f #f0f0f0; 
+}
+</code></pre>
+          <p class="section__text">
+            І це тільки для 1 елемента, а таких нюансів набагато більше. + треба
+            тримати в голові інформацію про те, що вже доступно для тої чи іншої
+            версії того чи іншого браузера, а що ні. Для цього часто
+            використовуютьяс наступні джерела:
+          </p>
+          <ul class="section__list resourses-list">
+            <li class="section__item">
+              <a href="https://caniuse.com/" class="section__link">CanIUse</a> -
+              вписуєте властивість і дізнаєтесь для яких браузерів вона доступна
+            </li>
+            <li class="section__item">
+              <a
+                href="https://developer.mozilla.org/en-US/docs/Web/CSS"
+                class="section__link"
+                >Developer Mozilla</a
+              >
+              тут в кінці кожної статті присвячені тій чи іншій темі стилів
+              можна побачити підтримку браузерів
+            </li>
+          </ul>
+          <p class="section__tecxt">
+            Окрім всього цього, також існує проблема, що з першого разу ви не
+            завжди зможете зробити повнісю правильне та ідеально працююче
+            рішення для всіх браузерів та гаджетів (кажу з власного досвіду). І
+            не тільки тому що у вас мало досвіду, а й тому, що важко завжи із
+            точністю передбачити що і як може повпливати на фінальний результат
+            вашого сайту в різних браузерах та гаджетах (і ми зараз не говоримо
+            про те, що у користувачів можуть бути встановлені певні розширення в
+            браузері які можуть впливати на зовнішній вигляд далеко не так, як
+            ми хочемо)
+          </p>
+          <p class="section__text">
+            І нарешті, щоб вирішити всі вище зазначені проблеми, а саме:
+          </p>
+          <ul class="section__list problem-list">
+            <li class="section__item">
+              Уникнути проблем із створення велосипеду, який ще і не буде їхати
+              як треба
+            </li>
+            <li class="section__item">
+              Уникнути проблем із написанням не крос браузерних стилів
+            </li>
+            <li class="section__item">
+              Уникнути проблем із написанням стилів, які в результаті не
+              підтримуються браузерами
+            </li>
+          </ul>
+          <p class="section__text">Люди і придумали фреймворки</p>
+        </div>
+      </section>
+      <section class="section content__wrapper">
+        <h2 class="section__title"><mark>Популярні фреймворки</mark></h2>
+        <div class="section__content">
+          <p class="section__text">
+            Нижче наведений список популярних рішень, які часто використовуються
+            при створені сайтів:
+          </p>
+
+          <ul class="section__list">
+            <li class="section__item">
+              <a href="" class="section__link">Reset</a>
+            </li>
+            <li class="section__item">
+              <a href="" class="section__link">Normalize</a>
+            </li>
+            <li class="section__item">
+              <a href="" class="section__link">Bootstrap</a>
+            </li>
+            <li class="section__item">
+              <a href="" class="section__link">Tailwind</a>
+            </li>
+            <li class="section__item">
+              <a href="" class="section__link">Materialize</a>
+            </li>
+          </ul>
+          <p class="section__text">
+            За наступним
+            <a
+              href="https://github.com/troxler/awesome-css-frameworks"
+              class="section__link"
+              >посиланням</a
+            >
+            можна переглянути перелік популярних рішень
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer__content content__wrapper">
+        <p class="footer__text">Стилізовано звичайними стилями</p>
+        <p class="footer__text">
+          Для фрагментів коду було використано інструмен
+          <a class="footer__link" href="https://prismjs.com/" target="_blank"
+            >Prism</a
+          >
+          та підключено через cdn
+          <p class="footer__text">Матеріал було підготовано в рамках курсу</p>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

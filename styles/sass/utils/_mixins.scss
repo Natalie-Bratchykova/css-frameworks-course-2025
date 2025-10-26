@@ -1,0 +1,22 @@
+@mixin theme-gradient() {
+  background: linear-gradient(to right, $marked-text-bg1, $marked-text-bg2);
+}
+
+@mixin marked-text($height: 3px) {
+  @include theme-gradient();
+  -webkit-background-clip: text;
+  color: transparent;
+  position: relative;
+
+  &::after {
+    display: block;
+    content: "";
+    width: 100%;
+    height: $height;
+    left: 0;
+    bottom: 0;
+    position: absolute;
+    opacity: 0.8;
+    @include theme-gradient();
+  }
+}

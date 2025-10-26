@@ -1,0 +1,48 @@
+$theme-purple-bg-color: rgb(105, 0, 204);
+
+.header {
+  @include theme-gradient();
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navigation__logo a {
+  text-transform: uppercase;
+  text-shadow: 0 0 10px #000;
+}
+
+.link {
+  color: $text-base-color;
+  text-decoration: none;
+}
+
+.navigation__links {
+  display: flex;
+  list-style: none;
+  gap: 5px;
+  padding-left: 0;
+}
+.navigation__link {
+  position: relative;
+  overflow: none;
+}
+.navigation__link::after {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: $text-base-color;
+  top: 102%;
+  left: 0;
+  content: "";
+  opacity: 0;
+}
+
+.navigation__link:hover::after {
+  opacity: 1;
+  transition: opacity 0.3s ease-in;
+}

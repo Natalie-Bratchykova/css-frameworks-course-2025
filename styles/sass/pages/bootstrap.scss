@@ -1,0 +1,16 @@
+@import "../utils/utils";
+@import "../partials/header";
+@import "../partials/section";
+@import "../partials/footer";
+
+// Необхідно згідно документації
+@import "../../../node_modules/bootstrap/scss/functions";
+// тут можемо перевизначити змінні для фону та кольору тексту сторінки
+$body-bg: #1c1f2f;
+$body-color: #d1caf2;
+// Необхідно згідно документації
+@import "../../../node_modules/bootstrap/scss/variables";
+@import "../../../node_modules/bootstrap/scss/variables-dark";
+@import "../../../node_modules/bootstrap/scss/maps";
+@import "../../../node_modules/bootstrap/scss/mixins";
+@import "../../../node_modules/bootstrap/scss/root";

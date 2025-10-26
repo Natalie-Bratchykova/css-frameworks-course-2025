@@ -1,0 +1,38 @@
+mark {
+  @include marked-text();
+}
+
+.section__content mark {
+  @include marked-text(1px);
+}
+
+.section__content,
+.section__text {
+  text-align: justify;
+}
+.section__link {
+  text-decoration: none;
+  color: inherit;
+  font-style: italic;
+
+  &:hover {
+    text-decoration: none;
+    @include marked-text(1px);
+  }
+}
+
+.section__list {
+  list-style: "🟣";
+}
+
+.problem-list {
+  list-style: "✔";
+}
+
+.issue-list {
+  list-style: "❌ ";
+}
+
+.resourses-list {
+  list-style: "🔗";
+}

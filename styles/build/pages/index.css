@@ -1,0 +1,166 @@
+@charset "UTF-8";
+.header {
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navigation__logo a {
+  text-transform: uppercase;
+  text-shadow: 0 0 10px #000;
+}
+
+.link {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.navigation__links {
+  display: flex;
+  list-style: none;
+  gap: 5px;
+  padding-left: 0;
+}
+
+.navigation__link {
+  position: relative;
+  overflow: none;
+}
+
+.navigation__link::after {
+  display: block;
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: #ffffff;
+  top: 102%;
+  left: 0;
+  content: "";
+  opacity: 0;
+}
+
+.navigation__link:hover::after {
+  opacity: 1;
+  transition: opacity 0.3s ease-in;
+}
+
+mark {
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+  -webkit-background-clip: text;
+  color: transparent;
+  position: relative;
+}
+mark::after {
+  display: block;
+  content: "";
+  width: 100%;
+  height: 3px;
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  opacity: 0.8;
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+}
+
+.section__content mark {
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+  -webkit-background-clip: text;
+  color: transparent;
+  position: relative;
+}
+.section__content mark::after {
+  display: block;
+  content: "";
+  width: 100%;
+  height: 1px;
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  opacity: 0.8;
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+}
+
+.section__content,
+.section__text {
+  text-align: justify;
+}
+
+.section__link {
+  text-decoration: none;
+  color: inherit;
+  font-style: italic;
+}
+.section__link:hover {
+  text-decoration: none;
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+  -webkit-background-clip: text;
+  color: transparent;
+  position: relative;
+}
+.section__link:hover::after {
+  display: block;
+  content: "";
+  width: 100%;
+  height: 1px;
+  left: 0;
+  bottom: 0;
+  position: absolute;
+  opacity: 0.8;
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+}
+
+.section__list {
+  list-style: "🟣";
+}
+
+.problem-list {
+  list-style: "✔";
+}
+
+.issue-list {
+  list-style: "❌ ";
+}
+
+.resourses-list {
+  list-style: "🔗";
+}
+
+.footer {
+  background: linear-gradient(to right, #5106db, #ef0e7f);
+}
+
+.footer__content {
+  color: #ffffff;
+}
+
+.footer__text {
+  margin: 0;
+}
+
+.footer__link {
+  text-decoration: none;
+  color: inherit;
+  position: relative;
+  font-style: italic;
+}
+.footer__link:after {
+  position: absolute;
+  display: block;
+  width: 100%;
+  content: "";
+  height: 1px;
+  background: #ffffff;
+  opacity: 0;
+  top: 100%;
+  left: 0;
+}
+.footer__link:hover:after {
+  opacity: 1;
+  transition: opacity 0.2s ease-in;
+}
+
+/*# sourceMappingURL=index.css.map */

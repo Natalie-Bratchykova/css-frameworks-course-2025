@@ -1,0 +1,8 @@
+@import '../../node_modules/modern-normalize/modern-normalize.css';
+.content__wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 10px 15px;
+}
+
+/*# sourceMappingURL=main.css.map */
